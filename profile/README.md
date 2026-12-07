@@ -1,18 +1,14 @@
 
 <div align="center">
 
-# WD Gestor LTDA
+<img src="../banner.png" alt="WD Gestor LTDA | Technology for Integrated Business Management" width="100%">
 
-### Technology for Integrated Business Management
-
-### Tecnologia para Gestão Empresarial Integrada
-
-**Technology · Security · Privacy · Innovation**
+<br>
 
 [![Website](https://img.shields.io/badge/Website-wdgestor.app.br-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://wdgestor.app.br)
 [![GitHub](https://img.shields.io/badge/GitHub-WD_Gestor-181717?style=for-the-badge&logo=github)](https://github.com/wdgestor)
 
-Brazil | Brasil
+🇧🇷 Brazil | Brasil
 
 </div>
 
